@@ -1,7 +1,7 @@
 'use strict';
 // Change the cache version for each new app-shell release.
 const PREFIX = 'waddadoo-studio:' + self.registration.scope + ':';
-const CACHE = PREFIX + 'v0.2-pwa-1';
+const CACHE = PREFIX + 'v0.3-pwa-1';
 const root = new URL('./', self.registration.scope);
 const shell = new URL('index.html', root).href;
 const assets = ['index.html', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png']
